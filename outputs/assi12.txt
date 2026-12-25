@@ -1,0 +1,6 @@
+$ ./assi12.sh
+Enter First String -- 
+Gagandeep
+Enter Second String -- 
+Singh
+Concatenated String is - Gagandeep singh
